@@ -1,0 +1,163 @@
+site_id,site_name,site_type,source,manual_verified,remarks,latitude,longitude
+POI_1,Kuppam Public School,school,OSM_POI,No,Generated from OSM POI,12.750414499999998,78.3358395
+POI_2,Taylor High School,school,OSM_POI,No,Generated from OSM POI,12.7489599,78.3396322
+POI_3,Sri Priya Nursing Home,hospital,OSM_POI,No,Generated from OSM POI,12.750134999999998,78.34284069999998
+POI_4,Rani Rathnam's R.R. Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.7509996,78.34113879999998
+POI_5,"Government General Hospital,Kuppam",hospital,OSM_POI,No,Generated from OSM POI,12.765145999999998,78.34957899999999
+POI_6,Ravi Childrens Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.749540700000003,78.34327139999999
+POI_7,Emaus Eye Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.748595099999996,78.33778059999999
+POI_8,Raviraj Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.7489436,78.33060789999999
+POI_9,Sri Venkateshwara Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.753158199999998,78.3446506
+POI_10,Ratna Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.750626,78.3455532
+POI_11,BRD Memorial Hospital,hospital,OSM_POI,No,Generated from OSM POI,12.750292899999998,78.3416682
+POI_12,"Area Hospital ,Kuppam",hospital,OSM_POI,No,Generated from OSM POI,12.7458197,78.3423029
+POI_13,"Government Hospital, Ponnamgur",hospital,OSM_POI,No,Generated from OSM POI,12.661975099999998,78.4126968
+POI_14,"APSRTC Bus Station , Kuppam",bus_station,OSM_POI,No,Generated from OSM POI,12.748913500000002,78.34552939999999
+POI_15,"Grama Sachivalayam, Dasegownur",government,OSM_POI,No,Generated from OSM POI,12.753973199999999,78.38284109999998
+POI_16,"ZP High School, Dasegowniyur",school,OSM_POI,No,Generated from OSM POI,12.754347000000001,78.3832666
+POI_17,Dasegowniyur Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.7550087,78.38369419999998
+POI_18,Paluru Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.7692699,78.41821909999999
+POI_19,AP Model School (Govt),school,OSM_POI,No,Generated from OSM POI,12.6805954,78.3390671
+POI_20,APMS Nadimur,school,OSM_POI,No,Generated from OSM POI,12.6806744,78.3394771
+POI_21,Pedda Bangarunatham Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.716536299999998,78.3670747
+POI_22,Vanaguttapalli Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.686231999999999,78.38966889999999
+POI_23,Mallanur Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.661818599999998,78.40933689999999
+POI_24,Adavi Budugur Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.657953900000003,78.4317485
+POI_25,Gundlamadugu Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.657541299999998,78.4555441
+POI_26,Sivanandhapuram Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.658315099999998,78.46205219999999
+POI_27,Kottaindlu Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.734611399999999,78.3725636
+POI_28,Erramannuguntalu Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.6420773,78.45712069999999
+POI_29,Chandam Govt school,school,OSM_POI,No,Generated from OSM POI,12.7327579,78.3761717
+POI_30,"Grama Sachivalayam, Chandam",government,OSM_POI,No,Generated from OSM POI,12.732597399999996,78.37646969999999
+POI_31,Chandam Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.732508999999999,78.3761058
+POI_32,Mittapalle Junction  Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.689620899999996,78.40240369999998
+POI_33,Vepur Mittapalli Junction Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.684159999999997,78.4009929
+POI_34,Vepur Mittapalli Village Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.683374099999996,78.4085578
+POI_35,Mittapalle Village  Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.691522799999998,78.4077294
+POI_36,,fuel,OSM_POI,No,Generated from OSM POI,12.727161199999996,78.3480738
+POI_37,,fuel,OSM_POI,No,Generated from OSM POI,12.736852299999999,78.3025009
+POI_38,,fuel,OSM_POI,No,Generated from OSM POI,12.750544600000001,78.3460554
+POI_39,Peddavanka Bus Stop,bus_station,OSM_POI,No,Generated from OSM POI,12.7043358,78.49572039999998
+POI_40,Kuppam Degree College,college,OSM_POI,No,Generated from OSM POI,12.723742099999999,78.35976419999999
+POI_41,Kuppam College of Nursing,college,OSM_POI,No,Generated from OSM POI,12.7229553,78.35871479999999
+POI_42,,industrial,OSM_POI,No,Generated from OSM POI,12.76371420920272,78.3458281455456
+POI_43,,industrial,OSM_POI,No,Generated from OSM POI,12.694765995542998,78.35050900532694
+POI_44,Kuppam Engineering College,college,OSM_POI,No,Generated from OSM POI,12.722696799654624,78.36037377359938
+POI_45,,industrial,OSM_POI,No,Generated from OSM POI,12.717797960332945,78.36029027792756
+POI_46,Hindalco Industries . Ltd,industrial,OSM_POI,No,Generated from OSM POI,12.727980317420808,78.35684806321845
+POI_47,,industrial,OSM_POI,No,Generated from OSM POI,12.7308519338489,78.35037623047403
+POI_48,,industrial,OSM_POI,No,Generated from OSM POI,12.727516847471573,78.3503790328813
+POI_49,,industrial,OSM_POI,No,Generated from OSM POI,12.729490073194595,78.34684435545599
+POI_50,APMS Nadimur,school,OSM_POI,No,Generated from OSM POI,12.680785805145922,78.33906416632432
+POI_51,Chandam Govt school,school,OSM_POI,No,Generated from OSM POI,12.732786436534479,78.37620833466953
+POI_52,Montfort Centenary School,school,OSM_POI,No,Generated from OSM POI,12.744571176269218,78.31813447236455
+POI_53,"APSRTC Bus Depot , Kuppam",industrial,OSM_POI,No,Generated from OSM POI,12.748015737185446,78.34626284818629
+POI_54,MFC Government Junior College  | MFC గవర్నమెంట్ జూనియర్ కాలేజ్,college,OSM_POI,No,Generated from OSM POI,12.745800832280974,78.33858491309681
+POI_55,Government Boys High School | గవర్నమెంట్ బాయ్స్ హై పాఠశాల,school,OSM_POI,No,Generated from OSM POI,12.748281537257226,78.34375244173357
+POI_56,Vikas degree college | వికాస్ డిగ్రీ కాలేజీ,college,OSM_POI,No,Generated from OSM POI,12.743716454551722,78.34469725597916
+POI_57,IRM Degree College | IRM డిగ్రీ కాలేజ్,college,OSM_POI,No,Generated from OSM POI,12.757228192542279,78.34043389355101
+POI_58,KGBV School Kuppam | KGBV పాఠశాల కుప్పం,school,OSM_POI,No,Generated from OSM POI,12.723819003173363,78.31349677751686
+POI_59,MN APSWREI Residential School and Junior College for Girls | ఎంఎన్ అప్స్వద్రీ రెసిడెన్షియల్ స్కూల్ అండ్ జూనియర్ కాలేజీ ఫర్ గర్ల్స్,school,OSM_POI,No,Generated from OSM POI,12.722463959293886,78.31291558610918
+RN_60,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7396469,78.3456892
+RN_61,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7202365,78.3651896
+RN_62,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7449352,78.342289
+RN_63,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7511208,78.3411423
+RN_64,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7499959,78.3434973
+RN_65,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7493654,78.340284
+RN_66,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7433196,78.3385754
+RN_67,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7440076,78.3377841
+RN_68,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7331482,78.3410222
+RN_69,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7495482,78.3403207
+RN_70,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7513341,78.3494625
+RN_71,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7428659,78.3412901
+RN_72,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7471653,78.3370224
+RN_73,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7478052,78.3320947
+RN_74,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7461659,78.2900516
+RN_75,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7548897,78.3653423
+RN_76,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6840267,78.3809606
+RN_77,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.746394,78.344448
+RN_78,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7506534,78.344518
+RN_79,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6947833,78.3648348
+RN_80,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7433068,78.3413173
+RN_81,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7434665,78.3413276
+RN_82,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6918305,78.4085467
+RN_83,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6831286,78.4000723
+RN_84,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6812234,78.4086608
+RN_85,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6832751,78.4086218
+RN_86,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6850143,78.3943282
+RN_87,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.707793,78.3976141
+RN_88,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7222801,78.3932099
+RN_89,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.742649,78.370737
+RN_90,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7448598,78.3454301
+RN_91,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7510257,78.3486946
+RN_92,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7444659,78.3596165
+RN_93,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.745282,78.3639714
+RN_94,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7422061,78.364669
+RN_95,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.718298,78.3717844
+RN_96,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7184364,78.3874712
+RN_97,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7338206,78.3772387
+RN_98,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7511736,78.3805405
+RN_99,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7122096,78.4180498
+RN_100,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7254498,78.4067778
+RN_101,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7217582,78.4072258
+RN_102,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7058437,78.4127685
+RN_103,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7337709,78.3713901
+RN_104,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7296529,78.374936
+RN_105,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7483456,78.3484587
+RN_106,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7573095,78.3481379
+RN_107,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7504567,78.3348957
+RN_108,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.750263,78.3339193
+RN_109,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7492687,78.3335545
+RN_110,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7496399,78.3366876
+RN_111,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7507912,78.3386399
+RN_112,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7491902,78.3366671
+RN_113,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7513098,78.3435649
+RN_114,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7536268,78.3450723
+RN_115,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7450094,78.3395443
+RN_116,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7215705,78.3601892
+RN_117,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7436337,78.3437151
+RN_118,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7459143,78.3367572
+RN_119,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6939093,78.4972731
+RN_120,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7544872,78.3332347
+RN_121,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7572002,78.3388975
+RN_122,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7639585,78.3608068
+RN_123,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7744747,78.4412005
+RN_124,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7685975,78.4203149
+RN_125,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6831953,78.3549684
+RN_126,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7137066,78.3266444
+RN_127,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.705706,78.3705797
+RN_128,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7373087,78.2766758
+RN_129,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7067996,78.3069969
+RN_130,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7319753,78.3329049
+RN_131,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6773807,78.3732497
+RN_132,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6517672,78.3824538
+RN_133,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6484836,78.4043757
+RN_134,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6824211,78.3846991
+RN_135,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6986071,78.3699939
+RN_136,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6977117,78.3943895
+RN_137,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7844543,78.4444108
+RN_138,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7563575,78.3866718
+RN_139,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.767798,78.3890903
+RN_140,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6942587,78.361777
+RN_141,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6520922,78.4164606
+RN_142,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6386191,78.4595018
+RN_143,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6406414,78.4562749
+RN_144,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6574981,78.4564289
+RN_145,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6852268,78.4960396
+RN_146,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7320931,78.2739087
+RN_147,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7698425,78.3467285
+RN_148,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.767391,78.3591517
+RN_149,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7039132,78.3788685
+RN_150,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6476115,78.4501601
+RN_151,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.6874939,78.3276646
+RN_152,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7396909,78.324837
+RN_153,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7398436,78.3227144
+RN_154,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7416767,78.3246704
+RN_155,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7405856,78.3227659
+RN_156,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7418233,78.3219478
+RN_157,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7430572,78.3211684
+RN_158,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7453513,78.3225683
+RN_159,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.745909,78.3208823
+RN_160,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7531089,78.3473193
+RN_161,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7276657,78.3587139
+RN_162,Road Node Candidate,road_intersection,OSM_Road_Node,No,Generated from road network node,12.7113163,78.4158226

@@ -1,0 +1,27 @@
+{
+"type": "FeatureCollection",
+"name": "kuppam_candidate_locations",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "amenity": "fuel", "site_type": "fuel_station", "bus": null, "name": null, "public_transport": null }, "geometry": { "type": "Point", "coordinates": [ 78.3480738, 12.7271612 ] } },
+{ "type": "Feature", "properties": { "amenity": "fuel", "site_type": "fuel_station", "bus": null, "name": null, "public_transport": null }, "geometry": { "type": "Point", "coordinates": [ 78.3025009, 12.7368523 ] } },
+{ "type": "Feature", "properties": { "amenity": "fuel", "site_type": "fuel_station", "bus": null, "name": null, "public_transport": null }, "geometry": { "type": "Point", "coordinates": [ 78.3460554, 12.7505446 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "APSRTC Bus Station , Kuppam", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.3455294, 12.7489135 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Dasegowniyur Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.3836942, 12.7550087 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Paluru Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4182191, 12.7692699 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Pedda Bangarunatham Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.3670747, 12.7165363 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Vanaguttapalli Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.3896689, 12.686232 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Mallanur Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4093369, 12.6618186 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Adavi Budugur Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4317485, 12.6579539 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Gundlamadugu Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4555441, 12.6575413 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Sivanandhapuram Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4620522, 12.6583151 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Kottaindlu Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.3725636, 12.7346114 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Erramannuguntalu Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4571207, 12.6420773 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Chandam Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.3761058, 12.732509 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Mittapalle Junction  Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4024037, 12.6896209 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Vepur Mittapalli Junction Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4009929, 12.68416 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Vepur Mittapalli Village Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4085578, 12.6833741 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Mittapalle Village  Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4077294, 12.6915228 ] } },
+{ "type": "Feature", "properties": { "amenity": "bus_station", "site_type": "bus_station", "bus": "yes", "name": "Peddavanka Bus Stop", "public_transport": "station" }, "geometry": { "type": "Point", "coordinates": [ 78.4957204, 12.7043358 ] } }
+]
+}
